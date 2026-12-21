@@ -28,8 +28,8 @@ that every question gets a legal answer before the time limit. The
 LLM ladder is: cloud API, then a local `qwen2.5vl:3b` in the image,
 then a regex parser.
 
-The submission deadline was 15 Aug 2026 AoE. The project did not
-submit an entry (section 5).
+The submission deadline was 15 Aug 2026 AoE. The project submitted an entry.
+The organizers did not shortlist it for the next phase (section 5).
 
 ## 2. Numbers
 
@@ -89,10 +89,11 @@ On 11 Aug two submission images were built on the Ubuntu machine:
 - `vla-ai_module:submission-056a826`
 - `vla-ai_module:submission-9a0f367` (the last `main` commit)
 
-**The project did not submit an entry.** The user confirmed this on
-22 Dec 2026. The images were never pushed to Docker Hub. No fork of
-`Yuxin916/CMU-VLN-Challenge-2026` was made. The 15 Aug deadline
-passed with no submission.
+**The project submitted an entry before the 15 Aug deadline.** The
+organizers did not shortlist it for the next phase (real-robot
+evaluation). The user confirmed this on 22 Dec 2026. The repository
+does not record which commit was submitted. No fork of
+`Yuxin916/CMU-VLN-Challenge-2026` exists now under the GitHub account.
 
 ## 6. Open items found on 22 Dec 2026
 
@@ -107,8 +108,24 @@ passed with no submission.
    699819 to 712075) stay untracked. This follows the convention:
    scores are committed, raw files are not. The files are only on
    the local disk.
-3. **Local worktrees.** 41 extra worktrees and 72 local branches remain
-   (`git worktree list`). Most hold merged or abandoned work.
+3. **Worktrees and branches (cleaned up on 22 Dec 2026).** All 41
+   extra worktrees are removed. Merged branches are deleted. Work
+   that was not on `main` is kept on `origin` as 16 `archive/*`
+   branches. Do not merge them:
+   - Unmerged commits: `archive/126-terminal-standoff`,
+     `archive/128-assoc-gate`, `archive/195-196-198-if-selection`,
+     `archive/99-tiebreak-gate`, `archive/box-geometry`,
+     `archive/fusion-lateral-clustering`,
+     `archive/point-overlap-merge`, `archive/pre-reboot-draft-a37b4db`,
+     `archive/pre-reboot-draft-a5997e8`.
+   - Uncommitted worktree changes: `archive/wip-128-gate-report`,
+     `archive/wip-133-fusion`, `archive/wip-146-leg-ceiling-test`,
+     `archive/wip-153-toolbox`, `archive/wip-155-verify-report`,
+     `archive/wip-162-rubric-goal`, `archive/wip-mainstate-replay`.
+   - The #218 fix stays on `fix/218-obs-floor` on `origin`.
+   The cleanup did not keep local Python environments, detector
+   caches, usage-ledger lines, or copies of cluster harvests that
+   `main` already has.
 4. **18 other open issues.** The largest themes:
    - Perception track fragmentation and flicker: #219, #220, #187,
      #179, #212, #210, #194.

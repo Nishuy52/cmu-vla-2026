@@ -2832,3 +2832,21 @@ The user confirmed that the project did not submit an entry. The
 15 Aug deadline passed with no submission. Section 5 of
 `docs/project_record.md` now records this. This replaces the
 "unknown" status in the previous entry.
+
+---
+
+## 22 Dec 2026 — Submission status corrected; worktrees cleaned up
+
+Correction to the previous entry: the project submitted an entry
+before the 15 Aug deadline. The organizers did not shortlist it for
+the next phase. The user missed that email. The project record and
+README now give this outcome.
+
+README is now the single starting point for the whole project. It
+gives the challenge, approach, layout, run steps, history, results,
+outcome, open items and a document index.
+
+Removed all 41 extra worktrees and deleted the merged branches. Work
+not on `main` moved to 16 `archive/*` branches on `origin`.
+`docs/project_record.md` §6 lists them. `fix/218-obs-floor` is pushed
+for #218.
