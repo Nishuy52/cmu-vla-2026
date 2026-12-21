@@ -98,8 +98,8 @@ does not record which commit was submitted. No fork of
 ## 6. Open items found on 22 Dec 2026
 
 1. **#218 fix not on `main`.** Commit `83b6d18` ("drop the answer
-   n_obs floor to 1") is only on the local branch
-   `fix/218-obs-floor`. It was never merged or pushed. Issue #218 was
+   n_obs floor to 1") was never merged. Its branch is deleted. The
+   source diff is in a comment on issue #218. Issue #218 was
    closed on GitHub; it is reopened on 22 Dec 2026 to track this. A replay found that the fix recovers 113 of
    128 real objects that the old floor rejected. It was never gated
    or measured live.
@@ -108,24 +108,11 @@ does not record which commit was submitted. No fork of
    699819 to 712075) stay untracked. This follows the convention:
    scores are committed, raw files are not. The files are only on
    the local disk.
-3. **Worktrees and branches (cleaned up on 22 Dec 2026).** All 41
-   extra worktrees are removed. Merged branches are deleted. Work
-   that was not on `main` is kept on `origin` as 16 `archive/*`
-   branches. Do not merge them:
-   - Unmerged commits: `archive/126-terminal-standoff`,
-     `archive/128-assoc-gate`, `archive/195-196-198-if-selection`,
-     `archive/99-tiebreak-gate`, `archive/box-geometry`,
-     `archive/fusion-lateral-clustering`,
-     `archive/point-overlap-merge`, `archive/pre-reboot-draft-a37b4db`,
-     `archive/pre-reboot-draft-a5997e8`.
-   - Uncommitted worktree changes: `archive/wip-128-gate-report`,
-     `archive/wip-133-fusion`, `archive/wip-146-leg-ceiling-test`,
-     `archive/wip-153-toolbox`, `archive/wip-155-verify-report`,
-     `archive/wip-162-rubric-goal`, `archive/wip-mainstate-replay`.
-   - The #218 fix stays on `fix/218-obs-floor` on `origin`.
-   The cleanup did not keep local Python environments, detector
-   caches, usage-ledger lines, or copies of cluster harvests that
-   `main` already has.
+3. **Worktrees and branches (cleaned up on 22 Dec 2026).** All
+   worktrees and all branches except `main` are deleted, local and on
+   `origin`. Unmerged experiments and uncommitted worktree changes
+   were not kept. `LOG.md` and the closed issues describe them.
+
 4. **18 other open issues.** The largest themes:
    - Perception track fragmentation and flicker: #219, #220, #187,
      #179, #212, #210, #194.

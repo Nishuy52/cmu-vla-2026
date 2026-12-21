@@ -162,10 +162,9 @@ record which commit we submitted. Two submission images were built on
 - Navigation and exploration: #193, #175, #103.
 - Measurement noise: #202.
 
-The #218 fix is on the branch `fix/218-obs-floor` and is not merged.
-Unmerged experiments and uncommitted work from old worktrees are
-kept on `archive/*` branches. `docs/project_record.md` §6 has the
-full list.
+The #218 fix is not merged. Its source diff is in a comment on issue
+#218. `main` is the only branch. `docs/project_record.md` §6 has the
+full list of open items.
 
 ## 9. Document index
 

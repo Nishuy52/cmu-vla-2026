@@ -2850,3 +2850,12 @@ Removed all 41 extra worktrees and deleted the merged branches. Work
 not on `main` moved to 16 `archive/*` branches on `origin`.
 `docs/project_record.md` §6 lists them. `fix/218-obs-floor` is pushed
 for #218.
+
+---
+
+## 22 Dec 2026 — Archive branches deleted
+
+The user asked to keep only `main`. Deleted the 16 `archive/*`
+branches and `fix/218-obs-floor` on `origin`. The unmerged work on
+them is not kept. The #218 fix diff is in a comment on issue #218.
+This replaces the archive note in the previous entry.
