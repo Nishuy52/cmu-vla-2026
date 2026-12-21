@@ -2823,3 +2823,12 @@ submission status is unknown. Found that the #218 fix (83b6d18) is
 only on the local branch `fix/218-obs-floor`. Reopened #218 to track
 it. About 190 MB of raw cluster harvests stay untracked, per the
 existing convention.
+
+---
+
+## 22 Dec 2026 — Submission status recorded
+
+The user confirmed that the project did not submit an entry. The
+15 Aug deadline passed with no submission. Section 5 of
+`docs/project_record.md` now records this. This replaces the
+"unknown" status in the previous entry.

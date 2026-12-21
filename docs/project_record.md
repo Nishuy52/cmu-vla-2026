@@ -28,7 +28,8 @@ that every question gets a legal answer before the time limit. The
 LLM ladder is: cloud API, then a local `qwen2.5vl:3b` in the image,
 then a regex parser.
 
-The submission deadline was 15 Aug 2026 AoE.
+The submission deadline was 15 Aug 2026 AoE. The project did not
+submit an entry (section 5).
 
 ## 2. Numbers
 
@@ -88,11 +89,10 @@ On 11 Aug two submission images were built on the Ubuntu machine:
 - `vla-ai_module:submission-056a826`
 - `vla-ai_module:submission-9a0f367` (the last `main` commit)
 
-The repository does not record a submission. There is no fork of
-`Yuxin916/CMU-VLN-Challenge-2026` under the GitHub account, and the
-submission steps in `SUBMISSION_SNAPSHOT.md` need a public fork.
-**The submission status is unknown from the repository.** Record the
-outcome here if it is known.
+**The project did not submit an entry.** The user confirmed this on
+22 Dec 2026. The images were never pushed to Docker Hub. No fork of
+`Yuxin916/CMU-VLN-Challenge-2026` was made. The 15 Aug deadline
+passed with no submission.
 
 ## 6. Open items found on 22 Dec 2026
 
