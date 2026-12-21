@@ -2810,3 +2810,16 @@ deselected. Committed on fix/216-track-flicker (68f8a91), not
 pushed. The #216 flicker signature stands as a known, unfixed
 defect; a geometry-aware redesign not reliant on AABB extent alone
 is the recommended follow-up, tracked as its own issue.
+
+---
+
+## 22 Dec 2026 — Closing project record written
+
+Wrote `docs/project_record.md`. It gives the summary, numbers,
+timeline, measured results, end state and open items of the project.
+README links to it. The repository records no submission. No fork of
+the challenge repository exists under the GitHub account, so the
+submission status is unknown. Found that the #218 fix (83b6d18) is
+only on the local branch `fix/218-obs-floor`. Reopened #218 to track
+it. About 190 MB of raw cluster harvests stay untracked, per the
+existing convention.
